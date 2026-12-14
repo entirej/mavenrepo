@@ -3,21 +3,21 @@
   <groupId>org.entirej</groupId>
   <artifactId>entirej-rwt-spring</artifactId>
   <versioning>
-    <lastUpdated>20261015062251</lastUpdated>
+    <lastUpdated>20261214160851</lastUpdated>
     <snapshot>
-      <timestamp>20261015.062251</timestamp>
-      <buildNumber>2</buildNumber>
+      <timestamp>20261214.160851</timestamp>
+      <buildNumber>3</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>DEVELOPMENT-20261015.062251-2</value>
-        <updated>20261015062251</updated>
+        <extension>jar</extension>
+        <value>DEVELOPMENT-20261214.160851-3</value>
+        <updated>20261214160851</updated>
       </snapshotVersion>
       <snapshotVersion>
-        <extension>jar</extension>
-        <value>DEVELOPMENT-20261015.062251-2</value>
-        <updated>20261015062251</updated>
+        <extension>pom</extension>
+        <value>DEVELOPMENT-20261214.160851-3</value>
+        <updated>20261214160851</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
