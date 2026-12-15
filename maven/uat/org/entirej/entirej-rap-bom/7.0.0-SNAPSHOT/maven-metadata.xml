@@ -3,16 +3,16 @@
   <groupId>org.entirej</groupId>
   <artifactId>entirej-rap-bom</artifactId>
   <versioning>
-    <lastUpdated>20261214160858</lastUpdated>
+    <lastUpdated>20261215161704</lastUpdated>
     <snapshot>
-      <timestamp>20261214.160858</timestamp>
-      <buildNumber>5</buildNumber>
+      <timestamp>20261215.161704</timestamp>
+      <buildNumber>6</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>7.0.0-20261214.160858-5</value>
-        <updated>20261214160858</updated>
+        <value>7.0.0-20261215.161704-6</value>
+        <updated>20261215161704</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

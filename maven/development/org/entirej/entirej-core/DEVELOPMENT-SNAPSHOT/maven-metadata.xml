@@ -3,21 +3,21 @@
   <groupId>org.entirej</groupId>
   <artifactId>entirej-core</artifactId>
   <versioning>
-    <lastUpdated>20261026061235</lastUpdated>
+    <lastUpdated>20261215161657</lastUpdated>
     <snapshot>
-      <timestamp>20261026.061235</timestamp>
-      <buildNumber>4</buildNumber>
+      <timestamp>20261215.161657</timestamp>
+      <buildNumber>5</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>DEVELOPMENT-20261026.061235-4</value>
-        <updated>20261026061235</updated>
+        <value>DEVELOPMENT-20261215.161657-5</value>
+        <updated>20261215161657</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>DEVELOPMENT-20261026.061235-4</value>
-        <updated>20261026061235</updated>
+        <value>DEVELOPMENT-20261215.161657-5</value>
+        <updated>20261215161657</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

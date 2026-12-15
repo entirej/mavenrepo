@@ -3,21 +3,21 @@
   <groupId>org.entirej</groupId>
   <artifactId>entirej-rwt-def</artifactId>
   <versioning>
-    <lastUpdated>20261015062232</lastUpdated>
+    <lastUpdated>20261215161701</lastUpdated>
     <snapshot>
-      <timestamp>20261015.062232</timestamp>
-      <buildNumber>3</buildNumber>
+      <timestamp>20261215.161701</timestamp>
+      <buildNumber>4</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>DEVELOPMENT-20261015.062232-3</value>
-        <updated>20261015062232</updated>
+        <extension>jar</extension>
+        <value>DEVELOPMENT-20261215.161701-4</value>
+        <updated>20261215161701</updated>
       </snapshotVersion>
       <snapshotVersion>
-        <extension>jar</extension>
-        <value>DEVELOPMENT-20261015.062232-3</value>
-        <updated>20261015062232</updated>
+        <extension>pom</extension>
+        <value>DEVELOPMENT-20261215.161701-4</value>
+        <updated>20261215161701</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
